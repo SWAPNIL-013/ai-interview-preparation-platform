@@ -1,0 +1,47 @@
+# Core
+fastapi
+uvicorn[standard]
+streamlit
+python-dotenv
+pydantic
+pydantic-settings
+
+# Auth
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+
+# Database
+sqlalchemy
+mysql-connector-python
+
+# ChromaDB
+chromadb
+
+# LLM Providers
+google-generativeai
+openai
+ollama
+
+# Document Parsing
+pypdf2
+pdfplumber
+python-docx
+pymupdf
+
+# Utils
+httpx
+requests
+aiofiles
+tenacity
+
+#STT
+faster-whisper
+
+#TTS
+edge-tts
+
+#Test
+pytest
+pytest-mock
+httpx

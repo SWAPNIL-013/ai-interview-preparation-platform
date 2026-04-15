@@ -1,0 +1,100 @@
+# ───────────────
+# Python
+# ───────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# ───────────────
+# Environment Variables (IMPORTANT)
+# ───────────────
+.env
+.env.*
+*.env
+
+
+
+# ───────────────
+# Logs
+# ───────────────
+*.log
+logs/
+
+# ───────────────
+# OS Files
+# ───────────────
+.DS_Store
+Thumbs.db
+
+# ───────────────
+# IDE / Editor
+# ───────────────
+.vscode/
+.idea/
+*.swp
+
+# ───────────────
+# Streamlit
+# ───────────────
+.streamlit/secrets.toml
+
+# ───────────────
+# Uploads / Temp Files
+# ───────────────
+uploads/
+temp/
+tmp/
+
+# ───────────────
+# Database
+# ───────────────
+*.db
+*.sqlite3
+
+# ───────────────
+# Build / Dist
+# ───────────────
+build/
+dist/
+*.egg-info/
+
+# ───────────────
+# Node (if frontend later)
+# ───────────────
+node_modules/
+
+# ───────────────
+# Jupyter (if used)
+# ───────────────
+.ipynb_checkpoints/
+
+# ───────────────
+# Test / Cache
+# ───────────────
+.pytest_cache/
+.mypy_cache/
+.cache/
+
+# ───────────────
+# AI / Model Files
+# ───────────────
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# ───────────────
+# Misc
+# ───────────────
+*.bak
+*.tmp
+
+voices/
+test.py
